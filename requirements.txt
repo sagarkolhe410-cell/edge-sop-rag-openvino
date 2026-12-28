@@ -1,0 +1,7 @@
+openvino-genai
+optimum-intel[openvino]
+nncf
+pypdf
+numpy
+gradio
+pytest
