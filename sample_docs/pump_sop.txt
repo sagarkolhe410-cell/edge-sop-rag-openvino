@@ -1,0 +1,15 @@
+Pump Cleaning SOP (sample for testing)
+
+Safety
+Switch off the main power before cleaning the pump.
+Wear gloves and safety glasses.
+
+Cleaning steps
+1. Close the inlet and outlet valves.
+2. Drain the remaining water.
+3. Wipe the outer body with a dry cloth.
+4. Remove dust from the motor vents.
+
+Restart
+Check that both valves are open before switching the power on.
+If the pump makes unusual noise, stop it and inform the supervisor.
