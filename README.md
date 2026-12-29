@@ -41,6 +41,14 @@ In factories, workshops, and enterprise teams, searching through long technical 
 | **PDF Parsing & Math** | `pypdf`, `numpy` |
 
 ---
+## Setup & Constraints
+- **OS / Hardware:** Windows, AMD Ryzen 5 7535HS, 15 GB RAM, Python 3.15, `.venv`
+- **Smart App Control (SAC):** Kept enabled. `torch` (blocked by SAC `WinError 4551`) and `gradio` (blocked by `meteorjson` DLL) are not used; UI runs on Python's built-in `http.server`.
+- **Models (local):**
+  - LLM: `models/qwen` (`OpenVINO/Qwen2.5-1.5B-Instruct-int4-ov`)
+  - Embeddings: `models/bge` (`OpenVINO/bge-base-en-v1.5-int8-ov`)
+
+---
 
 ## Project Structure
 
@@ -54,3 +62,12 @@ edge-sop-rag-openvino/
 ├── models/             # Local OpenVINO models (ignored in Git)
 ├── index/              # Generated chunks.json & vectors.npy (ignored in Git)
 └── README.md
+
+---
+## Run
+```powershell
+.venv\Scripts\Activate.ps1
+python ingest.py
+python rag_engine.py
+python app.py
+python benchmark.py
